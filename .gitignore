@@ -2,5 +2,8 @@ __pycache__/
 .venv/
 .idea/
 db/
-mongodb.log
+*.log
 data/products.json
+data/reviews.json
+data/amazon-meta.txt
+data/amazon-meta.txt.gz
