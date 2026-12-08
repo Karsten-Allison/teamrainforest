@@ -1,6 +1,6 @@
 {
   "Find one product": {
-    "milliseconds": 1.512,
+    "milliseconds": 2.003,
     "products": [
       {
         "_id": "0738700797",
@@ -12,8 +12,15 @@
     ]
   },
   "DVDs rated at least 4.5": {
-    "milliseconds": 20.879,
+    "milliseconds": 91.227,
     "products": [
+      {
+        "_id": "0307514161",
+        "title": "Rudolph the Red-Nosed Reindeer",
+        "group": "DVD",
+        "avg_rating": 4.5,
+        "review_count": 107
+      },
       {
         "_id": "0738900370",
         "title": "G3 - Live in Concert",
@@ -22,117 +29,110 @@
         "review_count": 65
       },
       {
-        "_id": "0767018877",
-        "title": "Monty Python's Flying Circus: Set 3, Episodes 14-19",
+        "_id": "0738900672",
+        "title": "Jeff Buckley - Live in Chicago",
         "group": "DVD",
         "avg_rating": 4.5,
-        "review_count": 7
+        "review_count": 5
       },
       {
-        "_id": "0767817680",
-        "title": "Howards End",
+        "_id": "0738919012",
+        "title": "Herbert Von Karajan - His Legacy for Home Video: New Year's Concert 1984",
         "group": "DVD",
-        "avg_rating": 4.5,
-        "review_count": 41
+        "avg_rating": 5.0,
+        "review_count": 3
       },
       {
-        "_id": "0767824555",
-        "title": "Hard Times",
+        "_id": "073891908X",
+        "title": "Herbert Von Karajan - His Legacy for Home Video: Beethoven Symphonies Nos. 1 & 8",
         "group": "DVD",
         "avg_rating": 4.5,
-        "review_count": 33
-      },
-      {
-        "_id": "0767827635",
-        "title": "Stir Crazy",
-        "group": "DVD",
-        "avg_rating": 4.5,
-        "review_count": 15
+        "review_count": 6
       }
     ]
   },
   "Products with at least 100 reviews": {
-    "milliseconds": 2.001,
+    "milliseconds": 4.002,
     "products": [
       {
-        "_id": "0939173379",
+        "_id": "0807220299",
+        "title": "Harry Potter and the Order of the Phoenix (Book 5 Audio CD)",
+        "group": "Book",
+        "avg_rating": 4.5,
+        "review_count": 4826
+      },
+      {
+        "_id": "0807282588",
+        "title": "Harry Potter and the Goblet of Fire (Book 4, Audio)",
+        "group": "Book",
+        "avg_rating": 5.0,
+        "review_count": 4741
+      },
+      {
+        "_id": "0439139600",
         "title": "Harry Potter and the Goblet of Fire (Book 4)",
         "group": "Book",
         "avg_rating": 5.0,
-        "review_count": 4652
+        "review_count": 4740
       },
       {
-        "_id": "0807220280",
-        "title": "Harry Potter and the Order of the Phoenix (Book 5, Audio)",
+        "_id": "043935806X",
+        "title": "Harry Potter and the Order of the Phoenix (Book 5)",
         "group": "Book",
         "avg_rating": 4.5,
-        "review_count": 4589
+        "review_count": 4735
       },
       {
-        "_id": "0939173344",
-        "title": "Harry Potter and the Sorcerer's Stone",
+        "_id": "0439139597",
+        "title": "Harry Potter and the Goblet of Fire (Book 4)",
         "group": "Book",
         "avg_rating": 5.0,
-        "review_count": 4130
-      },
-      {
-        "_id": "0385504209",
-        "title": "The Da Vinci Code",
-        "group": "Book",
-        "avg_rating": 3.5,
-        "review_count": 3032
-      },
-      {
-        "_id": "0440224675",
-        "title": "Hannibal",
-        "group": "Book",
-        "avg_rating": 3.0,
-        "review_count": 2454
+        "review_count": 4727
       }
     ]
   },
   "Products reviewed by one customer": {
-    "milliseconds": 6.629,
+    "milliseconds": 69.188,
     "products": [
       {
-        "_id": "0028639197",
-        "title": "The Complete Idiot's Guide to Getting Published (2nd Edition)",
-        "group": "Book",
-        "avg_rating": 4.5,
-        "review_count": 55
-      },
-      {
-        "_id": "0028641965",
-        "title": "Financial Custody: You, Your Money, and Divorce",
+        "_id": "0002202085",
+        "title": "London 360: Views Around British Airways",
         "group": "Book",
         "avg_rating": 5.0,
-        "review_count": 2
+        "review_count": 1
       },
       {
-        "_id": "0028643518",
-        "title": "Behind Bars: Surviving Prison",
-        "group": "Book",
-        "avg_rating": 4.5,
-        "review_count": 32
-      },
-      {
-        "_id": "0061050989",
-        "title": "Cat Spitting Mad: A Joe Grey Mystery (Joe Grey Mysteries (Hardcover))",
+        "_id": "000655069X",
+        "title": "Livingstone's Tribe: A Journey from Zanzibar to the Cape",
         "group": "Book",
         "avg_rating": 5.0,
+        "review_count": 1
+      },
+      {
+        "_id": "0007105916",
+        "title": "Doctor Who: Regeneration",
+        "group": "Book",
+        "avg_rating": 4.0,
+        "review_count": 5
+      },
+      {
+        "_id": "0007114494",
+        "title": "Critical Times: The History of the Times Literary Supplement",
+        "group": "Book",
+        "avg_rating": 4.0,
         "review_count": 6
       },
       {
-        "_id": "0071381392",
-        "title": "The No-Cry Sleep Solution: Gentle Ways to Help Your Baby Sleep Through the Night",
+        "_id": "0007120257",
+        "title": "Doctor Who : Regeneration",
         "group": "Book",
-        "avg_rating": 4.5,
-        "review_count": 343
+        "avg_rating": 4.0,
+        "review_count": 5
       }
     ]
   },
   "Related products": {
-    "milliseconds": 4.122,
+    "milliseconds": 4.005,
     "products": [
       {
         "_id": "0764110438",
@@ -154,6 +154,13 @@
         "group": "Book",
         "avg_rating": 4.0,
         "review_count": 1
+      },
+      {
+        "_id": "1582450773",
+        "title": "The Essential Shih Tzu (Howell Book House's Essential)",
+        "group": "Book",
+        "avg_rating": 4.0,
+        "review_count": 2
       }
     ]
   }

@@ -1,5 +1,6 @@
 {
-  "products": 28483,
-  "reviews": 377577,
-  "duplicate_reviews_removed": 8835
+  "products": 548552,
+  "reviews": 7446499,
+  "duplicate_reviews_removed": 146745,
+  "seconds": 97.753
 }

@@ -31,8 +31,9 @@ show("Products with at least 100 reviews", db.products.find(
     {"review_count": {"$gte": 100}}, fields
 ).sort("review_count", -1).limit(5))
 
+prod_ids = db.reviews.distinct("product_id", {"customer_id": "A14OJS0VWMOSWO"})
 show("Products reviewed by one customer", db.products.find(
-    {"reviews.customer_id": "A14OJS0VWMOSWO"}, fields
+    {"_id": {"$in": prod_ids}}, fields
 ).sort("_id", 1).limit(5))
 
 # Find the starting product, then search for its related ASINs.
