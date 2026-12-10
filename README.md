@@ -11,5 +11,6 @@ python load.py
 python queries.py
 python patterns.py
 streamlit run app.py
+python cluster.py stop
 
 prepare.py uses data/amazon-meta.txt.gz, or data/sample.txt

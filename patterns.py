@@ -19,6 +19,7 @@ products = client.rainforest_simple.products
 spark = (SparkSession.builder.master("spark://127.0.0.1:7077").appName("Rainforest pairs")
          .config("spark.jars.packages", "org.mongodb.spark:mongo-spark-connector_2.13:11.2.0")
          .config("spark.mongodb.read.connection.uri", "mongodb://127.0.0.1:27018/rainforest_simple.reviews")
+         .config("spark.executor.memory", "3g")
          .config("spark.driver.extraJavaOptions", "-Xss8m")
          .config("spark.executor.extraJavaOptions", "-Xss8m")
          .config("spark.sql.shuffle.partitions", str(partitions)).getOrCreate())
